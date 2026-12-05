@@ -74,15 +74,13 @@
   },
   {
     "name": "Matthias Bethge",
-    "file": "matthias.webp",
-    "image_url": "https://uni-tuebingen.de/fileadmin/_processed_/b/2/csm_Portrait_BethgeLab_MatthiasBethge_c0f0cea581.webp",
-    "page_url": "https://uni-tuebingen.de/forschung/forschungsschwerpunkte/cin/arbeitsgruppen-alumni/arbeitsgruppen/bethge-m-computational-neuroscience/",
-    "source_label": "University of Tübingen",
+    "file": "matthias.jpg",
+    "source_label": "Photo supplied by session organizers",
     "size": [
-      1260,
-      1260
+      200,
+      200
     ],
-    "bytes": 33242
+    "bytes": 9561
   },
   {
     "name": "Karteek Alahari",
