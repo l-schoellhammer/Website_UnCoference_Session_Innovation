@@ -1,0 +1,180 @@
+[
+  {
+    "name": "Pascale Fung",
+    "file": "pascale.jpg",
+    "image_url": "https://www.pascalefung.com/images/pascale.jpg",
+    "page_url": "https://www.pascalefung.com/",
+    "source_label": "Personal website",
+    "size": [
+      1280,
+      1505
+    ],
+    "bytes": 144214
+  },
+  {
+    "name": "Frank Hutter",
+    "file": "frank.jpg",
+    "image_url": "https://uni-freiburg.de/wp-content/uploads/hutti-1024x684.jpg",
+    "page_url": "https://uni-freiburg.de/frank-hutter-erhaelt-ki-innovationspreis-2026/",
+    "source_label": "University of Freiburg",
+    "size": [
+      1024,
+      684
+    ],
+    "bytes": 51977,
+    "credit": "Klaus Polkowski / Universität Freiburg"
+  },
+  {
+    "name": "Anastasia Varava",
+    "file": "anastasia.jpg",
+    "image_url": "https://images.ohmyhosting.se/ZcnJ_523uVqPT0TcnsGC_E4mIH8=/1240x1240/smart/filters:quality(85)/https%3A%2F%2Fwomenintech.se%2Fwp-content%2Fuploads%2F2026%2F04%2F32d81eee5d1c-prof_pic.jpg",
+    "page_url": "https://womenintech.se/speakers/anastasia-varava/",
+    "source_label": "Women in Tech Sweden",
+    "size": [
+      1240,
+      1240
+    ],
+    "bytes": 303696
+  },
+  {
+    "name": "Steffen Schneider",
+    "file": "steffen.jpg",
+    "image_url": "https://stes.io/img/avatar.jpg",
+    "page_url": "https://stes.io/",
+    "source_label": "Personal website",
+    "size": [
+      2856,
+      2856
+    ],
+    "bytes": 1450531
+  },
+  {
+    "name": "Alex Diehl",
+    "file": "alex.jpg",
+    "image_url": "https://cyber-valley.de/wp-content/uploads/2026/01/20220504_Diehl_Alex_01-768x512.jpg",
+    "page_url": "https://cyber-valley.de/people/alex-diehl/",
+    "source_label": "Cyber Valley",
+    "size": [
+      768,
+      512
+    ],
+    "bytes": 79936
+  },
+  {
+    "name": "Larissa Holzki",
+    "file": "larissa.jpg",
+    "image_url": "https://handelsblattgroup.com/wp-content/uploads/2025/11/Larissa-Holzki-TECH-Redaktionsleitung.jpg",
+    "page_url": "https://handelsblattgroup.com/Presse/larissa-holzki-uebernimmt-redaktionelle-leitung-der-tech-by-handelsblatt/",
+    "source_label": "Handelsblatt Media Group",
+    "size": [
+      1024,
+      1065
+    ],
+    "bytes": 205231
+  },
+  {
+    "name": "Matthias Bethge",
+    "file": "matthias.webp",
+    "image_url": "https://uni-tuebingen.de/fileadmin/_processed_/b/2/csm_Portrait_BethgeLab_MatthiasBethge_c0f0cea581.webp",
+    "page_url": "https://uni-tuebingen.de/forschung/forschungsschwerpunkte/cin/arbeitsgruppen-alumni/arbeitsgruppen/bethge-m-computational-neuroscience/",
+    "source_label": "University of Tübingen",
+    "size": [
+      1260,
+      1260
+    ],
+    "bytes": 33242
+  },
+  {
+    "name": "Karteek Alahari",
+    "file": "karteek.jpg",
+    "image_url": "https://lear.inrialpes.fr/people/alahari/karteek2016.jpg",
+    "page_url": "https://lear.inrialpes.fr/people/alahari/",
+    "source_label": "Inria personal profile",
+    "size": [
+      300,
+      405
+    ],
+    "bytes": 126705,
+    "credit": "V. Peregrin"
+  },
+  {
+    "name": "Nuria Oliver",
+    "file": "nuria.jpg",
+    "image_url": "https://ellisalicante.org/assets/img/people/nuria.jpg",
+    "page_url": "https://ellisalicante.org/people/nuriaoliver/",
+    "source_label": "ELLIS Alicante",
+    "size": [
+      192,
+      200
+    ],
+    "bytes": 28413
+  },
+  {
+    "name": "Fabian Theis",
+    "file": "fabian.webp",
+    "image_url": "https://theislab.bio/_astro/photo.gNJ7rTQn_1Trqvk.webp",
+    "page_url": "https://theislab.bio/people/fabian-theis/",
+    "source_label": "Theis Lab",
+    "size": [
+      800,
+      1000
+    ],
+    "bytes": 59724
+  },
+  {
+    "name": "Lisa Schöllhammer",
+    "file": "lisa.jpg",
+    "image_url": "https://elias-ai.eu/wp-content/uploads/2026/03/2078F666-9E2C-43CB-A78A-31D8DAF574A3-Bild.jpeg",
+    "page_url": "https://elias-ai.eu/elias-node-tubingen/",
+    "source_label": "ELIAS Alliance",
+    "size": [
+      800,
+      800
+    ],
+    "bytes": 104587
+  },
+  {
+    "name": "Tine Nørgaard Aage",
+    "file": "tine.png",
+    "image_url": "https://elias-ai.eu/wp-content/uploads/2025/01/TineNorgaardAage_Picture.png",
+    "page_url": "https://elias-ai.eu/elias-node-copenhagen/",
+    "source_label": "ELIAS Alliance",
+    "size": [
+      500,
+      500
+    ],
+    "bytes": 275663
+  },
+  {
+    "name": "Pierre-Antoine Amiand-Leroy",
+    "file": "pierre.png",
+    "image_url": "https://engineeringteam.hi-paris.fr/wp-content/uploads/2021/12/pierre-antoine-150x150.png",
+    "page_url": "https://engineeringteam.hi-paris.fr/about-us/",
+    "source_label": "Hi! PARIS Engineering Team",
+    "size": [
+      150,
+      150
+    ],
+    "bytes": 12162
+  },
+  {
+    "name": "Mo Niknafs",
+    "file": "mo.jpg",
+    "source_label": "Photo supplied by session organizers",
+    "size": [
+      500,
+      500
+    ],
+    "bytes": 39801
+  },
+  {
+    "name": "Al Esmail",
+    "file": "al.jpg",
+    "source_label": "Photo supplied by session organizers",
+    "size": [
+      409,
+      409
+    ],
+    "bytes": 27571
+  }
+]

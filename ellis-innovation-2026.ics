@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ELLIS Innovation Area//UnConference 2026//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ellis-innovation-2026-1208@session.local
+DTSTAMP:20261205T120000Z
+DTSTART:20261208T130000Z
+DTEND:20261208T150000Z
+SUMMARY:ELLIS Innovation Area Kick-off: From Frontier Research to Impact
+LOCATION:Room 352A\, Palais des Congres de Paris\, Paris
+DESCRIPTION:Founder Journeys\, Innovation PhD perspectives and a panel
+  on Papers\, Impact\, Commercialization. Poster session from 16:30 CET.
+URL:https://ellis-unconference.github.io/
+END:VEVENT
+END:VCALENDAR
