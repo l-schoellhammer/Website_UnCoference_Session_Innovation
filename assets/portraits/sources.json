@@ -49,7 +49,7 @@
     "bytes": 1450531
   },
   {
-    "name": "Alex Diehl",
+    "name": "Alexander Diehl",
     "file": "alex.jpg",
     "image_url": "https://cyber-valley.de/wp-content/uploads/2026/01/20220504_Diehl_Alex_01-768x512.jpg",
     "page_url": "https://cyber-valley.de/people/alex-diehl/",
@@ -59,6 +59,18 @@
       512
     ],
     "bytes": 79936
+  },
+  {
+    "name": "Louis Coppey",
+    "file": "louis.jpg",
+    "image_url": "https://cdn.prod.website-files.com/692822ddaad59f0a12948baf/6a63372464e90013f00a242c_69c263a96d390624d0da3a44_69bd75770a2c4aa4f011d4f2_LouisPortrait.jpeg",
+    "page_url": "https://www.pointnine.com/team",
+    "source_label": "Point Nine",
+    "size": [
+      1920,
+      1374
+    ],
+    "bytes": 1012301
   },
   {
     "name": "Larissa Holzki",
