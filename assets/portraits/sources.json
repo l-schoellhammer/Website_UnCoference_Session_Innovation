@@ -186,5 +186,25 @@
       409
     ],
     "bytes": 27571
+  },
+  {
+    "name": "Aaron Klein",
+    "file": "aaron.jpg",
+    "source_label": "Photo supplied by session organizers",
+    "size": [
+      500,
+      500
+    ],
+    "bytes": 43740
+  },
+  {
+    "name": "David Salinas",
+    "file": "david.jpg",
+    "source_label": "Photo supplied by session organizers",
+    "size": [
+      800,
+      800
+    ],
+    "bytes": 142386
   }
 ]
