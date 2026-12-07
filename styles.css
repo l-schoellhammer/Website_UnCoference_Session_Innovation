@@ -30,3 +30,32 @@ h2{font-family:Manrope,Arial,Helvetica,sans-serif;font-weight:650;font-size:clam
 @media(max-width:760px){.hero h1{font-size:clamp(2.5rem,8.7vw,3.6rem)}}
 @media(max-width:420px){.hero h1{font-size:2.5rem}}
 @media print{.hero h1{font-size:34pt}}
+
+
+/* Poster presentations */
+.poster-overview-link{display:inline-block;margin-top:12px;color:var(--green);font-size:.9375rem;font-weight:700}
+.poster-section{border-top:1px solid var(--line)}
+.poster-section .section-heading{align-items:flex-start;margin-bottom:20px}
+.poster-section .section-heading>p{flex-shrink:0;padding-top:4px}
+.poster-intro{max-width:760px;color:var(--muted);margin-bottom:30px}
+.poster-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:24px}
+.poster-card{min-width:0;padding:27px 28px 0;border:1px solid var(--line);border-top:3px solid var(--green);border-radius:4px;background:var(--white)}
+.poster-node{font-size:.75rem;line-height:1.55;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--green);margin-bottom:13px}
+.poster-card h3{font-family:Manrope,Arial,Helvetica,sans-serif;font-size:1.22rem;line-height:1.4;letter-spacing:-.02em;overflow-wrap:break-word}
+.poster-card .poster-presenter{margin:19px 0 0;font-size:.9375rem;line-height:1.55;color:var(--muted)}
+.poster-presenter span,.poster-presenter strong{display:block}
+.poster-presenter strong{color:var(--ink);font-weight:700;font-size:1rem}
+.poster-meta-label{font-size:.75rem;letter-spacing:.04em;margin-bottom:4px}
+.poster-card .poster-status{font-size:.875rem;line-height:1.5;color:var(--muted);margin-top:9px}
+.poster-project-link{display:inline-block;font-size:.875rem;font-weight:700;color:var(--green);margin-top:17px}
+.poster-description{margin-top:22px;border-top:1px solid var(--line)}
+.poster-description summary{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;min-height:54px;list-style:none;cursor:pointer;font-size:.9375rem;font-weight:700;color:var(--green)}
+.poster-description summary::-webkit-details-marker{display:none}
+.poster-description summary::after{content:'+';font-size:1.4rem;line-height:1;font-weight:400;flex-shrink:0}
+.poster-description[open] summary::after{content:'−'}
+.poster-description summary:hover{text-decoration:underline;text-underline-offset:.2em}
+.poster-description summary:focus-visible{outline:3px solid #d87b32;outline-offset:3px;border-radius:2px}
+.poster-description>p{font-size:.9375rem;line-height:1.75;color:#354b55;padding:0 0 24px;margin:0}
+@media(max-width:760px){.poster-grid{grid-template-columns:1fr;gap:20px}.poster-card{padding:22px 22px 0}.poster-card h3{font-size:1.15rem}.navigation nav{flex-wrap:wrap;row-gap:7px;column-gap:12px}}
+@media(max-width:420px){html{scroll-padding-top:165px}.navigation nav{justify-content:flex-start}.poster-card{padding-inline:19px}}
+@media print{.poster-grid{grid-template-columns:1fr}.poster-card{break-inside:avoid}.poster-description::details-content{content-visibility:visible}.poster-description summary{display:none}.poster-description>p{display:block;padding-top:15px}.poster-overview-link{display:none}}
