@@ -53,7 +53,7 @@ h2{font-family:Manrope,Arial,Helvetica,sans-serif;font-weight:650;font-size:clam
 .poster-description summary::-webkit-details-marker{display:none}
 .poster-description summary::after{content:'+';font-size:1.4rem;line-height:1;font-weight:400;flex-shrink:0}
 .poster-description[open] summary::after{content:'−'}
-.poster-description summary:hover{text-decoration:underline;text-underline-offset:.2em}
+.poster-description summary:hover{color:var(--ink)}
 .poster-description summary:focus-visible{outline:3px solid #d87b32;outline-offset:3px;border-radius:2px}
 .poster-description>p{font-size:.9375rem;line-height:1.75;color:#354b55;padding:0 0 24px;margin:0}
 @media(max-width:760px){.poster-grid{grid-template-columns:1fr;gap:20px}.poster-card{padding:22px 22px 0}.poster-card h3{font-size:1.15rem}.navigation nav{flex-wrap:wrap;row-gap:7px;column-gap:12px}}
